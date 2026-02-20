@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mortalz - Store</title>
+
+  <!-- Main Stylesheets -->
+  <link rel="stylesheet" href="Assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="Assets/css/style.css">
+  <link rel="stylesheet" href="Assets/icons/css/all.min.css">
+  <link rel="stylesheet" href="Assets/Hover-master/css/hover-min.css">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Assets/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0.0/jquery.counterup.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+
+
+<style>
+@media (max-width: 500px) {
+  .res-hdg {
+    font-size: 20px !important;
+  }
+  .res-pera {
+    font-size: 10px !important;
+  }
+}
+
+@media (max-width: 450px) {
+  .res-hdg {
+    font-size: 15px;
+  }
+
+  .title-assassin{
+    font-size: 13px !important;
+  }
+}
+
+@media (max-width: 575px) {
+
+.overlay-text{
+  font-size: 16px !important;
+}
+
+.card-img-top {
+    height: 200px;
+  }
+}
+
+
+@media (max-width: 769px) {
+  nav {
+    justify-content: center;
+  }
+
+  .card-title{
+    font-size: 17px;
+}
+
+}
+
+
+
+@media (max-width: 800px) {
+  nav {
+    justify-content: center;
+  }
+
+}
+
+
+@media (max-width: 850px) {
+
+  
+}
+@media (max-height: 700px) {
+  .sec1-hdg {
+    padding-top: 18rem;
+    font-size: 35px;
+  }
+
+  .sec1-pera {
+    font-size: 14px;
+  }
+
+  .logo {
+    width: 250px;
+    height: 100px;
+  }
+}
+
+@media (max-width: 991px) {
+  .res-hdg{
+    font-size: 35px !important;
+  }
+  .res-pera{
+    font-size: 15px;
+  }
+  .logo{
+    bottom: 40px;
+    left: -20px !important;
+}
+
+
+  #ql{
+    display: none;
+  }
+  
+
+  #gamecard6,#gamecard10,#gamecard14,#gamecard13,#gamecard17,#gamecard18{
+    display: none !important;
+  }
+
+  
+  #gamecard6-2,#gamecard10-2,#gamecard14-2,#gamecard13-2,#gamecard17-2,#gamecard18-2{
+    display: block !important;
+  }
+}
+
+@media (max-width: 1199px) {
+
+  .nav-links-col {
+    display: none !important;
+  }
+  .menu-toggle {
+    display: block !important;
+    position: absolute;
+    right: 60px;
+    bottom: 30px;
+  }
+  .social-icons{
+    display: none !important;
+  }
+  .login-btn{
+    display: none;
+
+}
+.upname{
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 992px) {
+
+  .tournament-heading{
+    font-size: 3rem;
+
+  }
+  .bloghdg {
+    font-size: 3rem;
+  }
+
+
+  .upcoming-heading{
+    font-size: 2rem;
+
+  }
+  .upname{
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .res-hdg {
+    font-size: 28px;
+  }
+  .res-pera {
+    font-size: 13px;
+  }
+
+  .cpdiv{
+    font-size: 11px;
+  }
+  
+.logo{
+  height: 110px;  
+  width: 250px;
+}
+
+.footin{
+  margin-bottom: 100px !important;
+}
+
+
+
+  
+
+nav .nav-links {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+  .auth-buttons {
+    display: none; 
+  }
+
+
+}
+@media (max-width: 700px) {
+
+
+}
+
+@media (max-width: 600px) {
+
+
+
+}
+
+
+@media (max-width: 576px) {
+
+
+
+}
+@media (max-width: 500px) {
+
+
+
+}
+@media (max-width: 1400px) {
+
+}
+
+</style>
+
+   
+</head>
+
+<body>
+  
+  <div class="overlay"></div>
+
+  <div class="content">
+
+<div class="container-fluid backfluid-store">
+  <div class="gradient-overlay"></div>
+  <div class="container-fluid mainfluid">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <div class="row w-100 align-items-center">
+          
+          <div class="col-11 col-md-11 col-lg-6 col-xl-2 d-flex align-items-center">
+            <a class="navbar-brand text-white fw-bold" href="index.html">
+              <img src="Assets/Images/logo.png" class="me-2 mt-2 logo">
+            </a>
+          </div>
+    
+          <div class="col-12 col-lg-8 col-xl-8 d-flex justify-content-center nav-links-col">
+            <ul class="navbar-nav d-flex flex-row gap-3 myul">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="games.html">Games</a></li>
+              <li class="nav-item"><a class="nav-link" href="store.html">Store</a></li>
+              <li class="nav-item"><a class="nav-link" href="tournaments.html">Tournaments</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+ 
+            </ul>
+
+            
+          </div>
+    
+          <div class="col-1 col-md-1 col-lg-6 col-xl-2 text-end">
+            
+            <div class="justify-content-end align-items-center flex-column flex-lg-row">
+
+            <div class="social-icons d-flex mt-2 navicnsdiv">
+
+                <a style="text-decoration: none; margin-left:30px !important ;" href="https://facebook.com" target="_blank" data-aos="fade-right" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="200"><i class="fab fa-facebook-f"></i></a>
+                <a style="text-decoration: none;" href="https://twitter.com" target="_blank" data-aos="fade-right" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="300"><i class="fab fa-twitter"></i></a>
+                <a style="text-decoration: none;" href="https://youtube.com" target="_blank" data-aos="fade-right" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="400"><i class="fab fa-youtube"></i></a>
+            
+              </div>
+
+              <a href="login.html" style="text-decoration: none;"><button class="login-btn hvr-bounce-to-top" data-aos="fade-left" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="300">Login / Sign Up</button></a> 
+              
+              <button class="menu-toggle d-inline-block d-xl-none mt-2" onclick="toggleSideMenu()">
+                <i class="fas fa-bars"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+ <div class="side-menu" id="sideMenu">
+  <span class="close-btn" onclick="toggleSideMenu()">×</span>
+  <ul style="font-family: gamestyle;">
+    <li class="nav-item side-list mt-5"><a class="nav-link side-a" href="index.html">Home</a></li>
+    <li class="nav-item side-list"><a class="nav-link side-a" href="games.html">Games</a></li>
+    <li class="nav-item side-list"><a class="nav-link side-a" href="store.html">Store</a></li>
+    <li class="nav-item side-list"><a class="nav-link side-a" href="tournaments.html">Tournaments</a></li>
+    <li class="nav-item side-list"><a class="nav-link side-a" href="about.html">About</a></li>
+    <li class="nav-item side-list"><a class="nav-link side-a" href="contact.html">Contact</a></li>
+  </ul>
+  <a href="login.html"><button style="font-family: gamestyle; font-size: 12px;" class="login-btn2 mt-3">Login / Sign Up</button></a>
+
+</div>
+<div class="txt-div">
+<h1 class="sec1-hdg res-hdg" data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="200">
+  Your Gaming Marketplace
+</h1>
+<p class="sec1-pera res-pera" data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="500">
+  Everything You Need to Play More
+</p>
+
+</div>
+
+<script>
+  function toggleSideMenu() {
+    document.getElementById('sideMenu').classList.toggle('show');
+  }
+
+</script>
+
+
+  </div>
+  <div class="gradient-line"></div>
+  <!-- backfluid -->
+  </div>
+    <!-- content -->
+</div>
+
+
+
+<div class="container-fluid section2-games">
+
+
+<h1 class="sec2-hdg res-hdg" data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom">In Game Currencies</h1>
+<div class="row justify-content-center mt-3 mb-4">
+ <div class="search-wrapper d-flex align-items-center gap-2"
+     data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="200">
+
+  <i class="bi bi-search ps-3"></i>
+
+  <input type="text"
+         id="gameSearch"
+         class="neon-search"
+         placeholder="Search currencies...">
+
+  <button class="search-btn hvr-bounce-to-top" onclick="filterCurrencies()">
+    Search
+  </button>
+
+</div>
+
+
+<div class="row mt-5">
+
+      <!-- Card 1: PUBG UC -->
+      <div class="col-lg-4 col-md-6">
+        <div class="currency-card">
+          <img src="Assets/Images/uc.png" alt="PUBG UC" class="currency-img2">
+          <h4>PUBG UC</h4>
+          <button class="buy-btn hvr-bounce-to-top">Buy Now</button>
+        </div>
+      </div>
+
+      <!-- Card 2: Free Fire Diamonds -->
+      <div class="col-lg-4 col-md-6">
+        <div class="currency-card">
+          <img src="Assets/Images/ff-dim.png" alt="Free Fire Diamonds" class="currency-img">
+          <h4>Free Fire Diamonds</h4>
+          <button class="buy-btn hvr-bounce-to-top">Buy Now</button>
+        </div>
+      </div>
+
+      <!-- Card 3: Roblox Robux -->
+      <div class="col-lg-4 col-md-6">
+        <div class="currency-card">
+          <img src="Assets/Images/robloxrobucks.png" alt="Robux" class="currency-img">
+          <h4>Roblox Robux</h4>
+          <button class="buy-btn hvr-bounce-to-top">Buy Now</button>
+        </div>
+      </div>
+
+
+      
+      <!-- Card 4: COD CP -->
+      <div class="col-lg-4 col-md-6">
+        <div class="currency-card">
+          <img src="Assets/Images/cp.png" alt="COD CP" class="currency-img3">
+          <h4>Call of Duty CP</h4>
+          <button class="buy-btn hvr-bounce-to-top">Buy Now</button>
+        </div>
+      </div>
+
+      <!-- Card 5: Fortnite V-Bukcs -->
+      <div class="col-lg-4 col-md-6">
+        <div class="currency-card">
+          <img src="Assets/Images/fort-bucks.png" alt="Fortnite V-Bukcs" class="currency-img">
+          <h4>Fortnite V-Bucks</h4>
+          <button class="buy-btn hvr-bounce-to-top">Buy Now</button>
+        </div>
+      </div>
+
+      <!-- Card 6: Valorant Points -->
+      <div class="col-lg-4 col-md-6">
+        <div class="currency-card">
+          <img src="Assets/Images/val-coin.png" alt="Valorant Points" class="currency-img">
+          <h4>Valorant Points</h4>
+          <button class="buy-btn hvr-bounce-to-top">Buy Now</button>
+        </div>
+      </div>
+          <!-- Card 7: Apex Legends -->
+          <div class="col-lg-4 col-md-6">
+            <div class="currency-card">
+              <img src="Assets/Images/apex-coins.png" alt="Apex Legends" class="currency-img2">
+              <h4>Apex Legend Coins</h4>
+              <button class="buy-btn hvr-bounce-to-top">Buy Now</button>
+            </div>
+          </div>
+    
+          <!-- Card 8: CSGO -->
+          <div class="col-lg-4 col-md-6">
+            <div class="currency-card">
+              <img src="Assets/Images/CSGO-coins.png" alt="CSGO" class="currency-img2">
+              <h4>CSGO Coins</h4>
+              <button class="buy-btn hvr-bounce-to-top">Buy Now</button>
+            </div>
+          </div>
+    
+          <!-- Card 9: COC -->
+          <div class="col-lg-4 col-md-6">
+            <div class="currency-card">
+              <img src="Assets/Images/coc-gems.png" alt="GEMS" class="currency-img3">
+              <h4>Clash of Clans Gems</h4>
+              <button class="buy-btn hvr-bounce-to-top">Buy Now</button>
+            </div>
+          </div>
+</div>
+
+
+</div>
+
+
+<!-- section2-games -->
+</div>
+
+<script>
+function filterCurrencies() {
+  let input = document.getElementById("gameSearch").value.toLowerCase();
+  let cards = document.querySelectorAll(".currency-card");
+
+  cards.forEach(card => {
+    let title = card.querySelector("h4").innerText.toLowerCase();
+    if (title.includes(input)) {
+      card.parentElement.style.display = "block";
+    } else {
+      card.parentElement.style.display = "none";
+    }
+  });
+}
+</script>
+
+<div class="section-divider"></div>
+
+<div class="container-fluid bg-dark text-white pt-5 pb-4">
+  <div class="container-fluid footin" style="margin-bottom: 100px !important;">
+    <div class="row">
+
+      <!-- Contact -->
+      <div class="col-lg-4 col-md-6 mb-4 col-8" id="leftsidefooter">
+        <h3 class="fw-bold pb-4" style="font-family: gamestyle;">Contact Us</h3>
+        <p style="font-weight: 600;"><i class="bi bi-telephone-fill"></i> +92 3194725035</p>
+        <p style="font-weight: 600;"><i class="bi bi-geo-alt-fill"></i> Korangi 5 1/2 D-496</p>
+        <p style="font-weight: 600;"><i class="bi bi-envelope-fill"></i> topmuneeb@gmail.com</p>
+        <p style="font-weight: 600;font-family: gamestyle;"><i class="bi bi-globe2"></i> mortalz</p>
+      </div>
+
+      <!-- Links -->
+      <div class="col-lg-4 mb-4" id="ql">
+        <h3 class="fw-bold pb-4" style="font-family: gamestyle;">Quick Links</h3>
+        <ul class="list-unstyled" style="font-size: 16px; font-weight: 600;font-family: gamestyle;">
+          <li class=""><a href="games.html" class="text-white text-decoration-none">Games</a></li>
+          <li class="pt-2"><a href="store.html" class="text-white text-decoration-none">Store</a></li>
+          <li class="pt-2"><a href="tournaments.html" class="text-white text-decoration-none">Tournaments</a></li>
+          <li class="pt-2"><a href="about.html" class="text-white text-decoration-none">About</a></li>
+
+
+        </ul>
+      </div>
+
+      <!-- Latest -->
+      <div class="col-lg-4 col-md-6 mb-4 col-4">
+        <h3 class="fw-bold pb-4" style="font-family: gamestyle;">Follow Us</h3>
+        <div class="d-flex gap-2 mt-2 social-icons2">
+          <a href="#"><i class="bi bi-facebook fs-4 text-white"></i></a>
+          <a href="#"><i class="bi bi-whatsapp fs-4 text-white"></i></a>
+          <a href="#"><i class="bi bi-youtube fs-4 text-white"></i></a>
+          <a href="#"><i class="bi bi-instagram fs-4 text-white"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="border-light" />
+  
+    <div class="text-center cpdiv mt-3" style="font-family: gamestyle; margin-bottom: 30px !important;">
+      <p class="mb-2"><span class="text-white" style="font-family: gamestyle;">Copyright</span> © <span class="text-white" style="font-family: gamestyle;">Mortalz .</span> <span class="text-white ps-3" style="font-family: gamestyle;word-spacing: 4px;"> All Rights are Reserved</span></p>
+      <p class="mb-0" style="display: inline-block; display: inline;"><span class="text-white pe-1" style="font-family: gamestyle; word-spacing: 8px;">This site is Developed by</span> </p>
+
+<span data-aos="fade-up" data-aos-delay="1000" data-aos-duration="1000" data-aos-offset="70">M</span><span data-aos="fade-up" data-aos-delay="1100" data-aos-duration="1000" data-aos-offset="70">u</span><span data-aos="fade-up" data-aos-delay="1200" data-aos-duration="1000" data-aos-offset="70">n</span><span data-aos="fade-up" data-aos-delay="1300" data-aos-duration="1000" data-aos-offset="70">e</span><span data-aos="fade-up" data-aos-delay="1400" data-aos-duration="1000" data-aos-offset="70">e</span><span data-aos="fade-up" data-aos-delay="1500" data-aos-duration="1000" data-aos-offset="70">b</span>
+<span data-aos="fade-up" data-aos-delay="1600" data-aos-duration="1000" data-aos-offset="70">&nbsp;</span><span data-aos="fade-up" data-aos-delay="1700" data-aos-duration="1000" data-aos-offset="70">U</span><span data-aos="fade-up" data-aos-delay="1800" data-aos-duration="1000" data-aos-offset="70">r</span><span data-aos="fade-up" data-aos-delay="900" data-aos-offset="70">&nbsp;</span><span data-aos="fade-up" data-aos-delay="1900" data-aos-duration="1000" data-aos-offset="70">R</span><span data-aos="fade-up" data-aos-delay="2000" data-aos-duration="1000" data-aos-offset="70">e</span><span data-aos="fade-up" data-aos-delay="2100" data-aos-duration="1000" data-aos-offset="70">h</span><span data-aos="fade-up" data-aos-delay="2200" data-aos-duration="1000" data-aos-offset="70">m</span><span data-aos="fade-up" data-aos-delay="2300" data-aos-duration="1000" data-aos-offset="70">a</span><span data-aos="fade-up" data-aos-delay="2400" data-aos-duration="1000" data-aos-offset="70">n</span>
+
+
+    </div>
+
+
+
+
+
+<script>
+AOS.init({
+    once: true, 
+    offset: 120,
+    duration: 800,
+    easing: 'ease-in-out'
+  });
+</script>
+
+</body>
+</html>

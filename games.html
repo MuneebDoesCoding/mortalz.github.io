@@ -1,0 +1,1716 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mortalz - Games</title>
+
+  <!-- Main Stylesheets -->
+  <link rel="stylesheet" href="Assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="Assets/css/style.css">
+  <link rel="stylesheet" href="Assets/icons/css/all.min.css">
+  <link rel="stylesheet" href="Assets/Hover-master/css/hover-min.css">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Assets/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0.0/jquery.counterup.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+
+
+<style>
+@media (max-width: 500px) {
+  .res-hdg {
+    font-size: 20px !important;
+  }
+  .res-pera {
+    font-size: 10px !important;
+  }
+}
+
+@media (max-width: 450px) {
+  .res-hdg {
+    font-size: 15px;
+  }
+
+  .title-assassin{
+    font-size: 13px !important;
+  }
+}
+
+@media (max-width: 575px) {
+
+.overlay-text{
+  font-size: 16px !important;
+}
+
+.card-img-top {
+    height: 200px;
+  }
+}
+
+
+@media (max-width: 769px) {
+  nav {
+    justify-content: center;
+  }
+
+  .card-title{
+    font-size: 17px;
+}
+
+}
+
+
+
+@media (max-width: 800px) {
+  nav {
+    justify-content: center;
+  }
+
+}
+
+
+@media (max-width: 850px) {
+
+  
+}
+@media (max-height: 700px) {
+  .sec1-hdg {
+    padding-top: 18rem;
+    font-size: 35px;
+  }
+
+  .sec1-pera {
+    font-size: 14px;
+  }
+
+  .logo {
+    width: 250px;
+    height: 100px;
+  }
+}
+
+@media (max-width: 991px) {
+  .res-hdg{
+    font-size: 35px !important;
+  }
+  .res-pera{
+    font-size: 15px;
+  }
+  .logo{
+    bottom: 40px;
+    left: -20px !important;
+}
+
+
+  #ql{
+    display: none;
+  }
+  
+
+  #gamecard6,#gamecard10,#gamecard14,#gamecard13,#gamecard17,#gamecard18{
+    display: none !important;
+  }
+
+  
+  #gamecard6-2,#gamecard10-2,#gamecard14-2,#gamecard13-2,#gamecard17-2,#gamecard18-2{
+    display: block !important;
+  }
+}
+
+@media (max-width: 1199px) {
+
+  .nav-links-col {
+    display: none !important;
+  }
+  .menu-toggle {
+    display: block !important;
+    position: absolute;
+    right: 60px;
+    bottom: 30px;
+  }
+  .social-icons{
+    display: none !important;
+  }
+  .login-btn{
+    display: none;
+
+}
+.upname{
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 992px) {
+
+  .tournament-heading{
+    font-size: 3rem;
+
+  }
+  .bloghdg {
+    font-size: 3rem;
+  }
+
+
+  .upcoming-heading{
+    font-size: 2rem;
+
+  }
+  .upname{
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .res-hdg {
+    font-size: 28px;
+  }
+  .res-pera {
+    font-size: 13px;
+  }
+
+  .cpdiv{
+    font-size: 11px;
+  }
+  
+.logo{
+  height: 110px;  
+  width: 250px;
+}
+
+.footin{
+  margin-bottom: 100px !important;
+}
+
+
+
+  
+
+nav .nav-links {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+  .auth-buttons {
+    display: none; 
+  }
+
+
+}
+@media (max-width: 700px) {
+
+
+}
+
+@media (max-width: 600px) {
+
+
+
+}
+
+
+@media (max-width: 576px) {
+
+
+
+}
+@media (max-width: 500px) {
+
+
+
+}
+@media (max-width: 1400px) {
+
+}
+
+</style>
+
+   
+</head>
+
+<body>
+  
+  <div class="overlay"></div>
+
+  <div class="content">
+
+<div class="container-fluid backfluid-games">
+  <div class="gradient-overlay"></div>
+  <div class="container-fluid mainfluid">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <div class="row w-100 align-items-center">
+          
+          <div class="col-11 col-md-11 col-lg-6 col-xl-2 d-flex align-items-center">
+            <a class="navbar-brand text-white fw-bold" href="index.html">
+              <img src="Assets/Images/logo.png" class="me-2 mt-2 logo">
+            </a>
+          </div>
+    
+          <div class="col-12 col-lg-8 col-xl-8 d-flex justify-content-center nav-links-col">
+            <ul class="navbar-nav d-flex flex-row gap-3 myul">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="games.html">Games</a></li>
+              <li class="nav-item"><a class="nav-link" href="store.html">Store</a></li>
+              <li class="nav-item"><a class="nav-link" href="tournaments.html">Tournaments</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+ 
+            </ul>
+
+            
+          </div>
+    
+          <div class="col-1 col-md-1 col-lg-6 col-xl-2 text-end">
+            
+            <div class="justify-content-end align-items-center flex-column flex-lg-row">
+
+            <div class="social-icons d-flex mt-2 navicnsdiv">
+
+                <a style="text-decoration: none; margin-left:30px !important ;" href="https://facebook.com" target="_blank" data-aos="fade-right" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="200"><i class="fab fa-facebook-f"></i></a>
+                <a style="text-decoration: none;" href="https://twitter.com" target="_blank" data-aos="fade-right" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="300"><i class="fab fa-twitter"></i></a>
+                <a style="text-decoration: none;" href="https://youtube.com" target="_blank" data-aos="fade-right" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="400"><i class="fab fa-youtube"></i></a>
+            
+              </div>
+
+              <a href="login.html" style="text-decoration: none;"><button class="login-btn hvr-bounce-to-top" data-aos="fade-left" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="300">Login / Sign Up</button></a> 
+              
+              <button class="menu-toggle d-inline-block d-xl-none mt-2" onclick="toggleSideMenu()">
+                <i class="fas fa-bars"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+ <div class="side-menu" id="sideMenu">
+  <span class="close-btn" onclick="toggleSideMenu()">×</span>
+  <ul style="font-family: gamestyle;">
+    <li class="nav-item side-list mt-5"><a class="nav-link side-a" href="index.html">Home</a></li>
+    <li class="nav-item side-list"><a class="nav-link side-a" href="games.html">Games</a></li>
+    <li class="nav-item side-list"><a class="nav-link side-a" href="store.html">Store</a></li>
+    <li class="nav-item side-list"><a class="nav-link side-a" href="tournaments.html">Tournaments</a></li>
+    <li class="nav-item side-list"><a class="nav-link side-a" href="about.html">About</a></li>
+    <li class="nav-item side-list"><a class="nav-link side-a" href="contact.html">Contact</a></li>
+  </ul>
+  <a href="login.html"><button style="font-family: gamestyle; font-size: 12px;" class="login-btn2 mt-3">Login / Sign Up</button></a>
+
+</div>
+<div class="txt-div">
+  <h1 class="sec1-hdg res-hdg" data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="200">All Your Favorite Games</h1>
+  <p class="sec1-pera res-pera" data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="500">Play Without Limits</p>
+</div>
+
+<script>
+  function toggleSideMenu() {
+    document.getElementById('sideMenu').classList.toggle('show');
+  }
+
+</script>
+
+
+  </div>
+  <div class="gradient-line"></div>
+  <!-- backfluid -->
+  </div>
+    <!-- content -->
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="container-fluid section2-games">
+
+
+<h1 class="sec2-hdg res-hdg" data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom">Latest & Trending Games</h1>
+<div class="row justify-content-center mt-3 mb-4">
+  <div class="search-wrapper" data-aos="zoom-in" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="200">
+  <i class="bi bi-search ps-3"></i>
+  <input 
+    type="text"
+    id="gameSearch"
+    class="neon-search"
+    placeholder="Search games..."
+    onkeyup="searchGames()"
+  >
+</div>
+
+</div>
+
+<div class="row mt-5">
+
+
+  
+
+<!-- GTA VI -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard1">
+  <div class="game-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/gta6-logo.jpg"  class="card-img-top" alt="GTA VI">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">GTA VI</h5>
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- PUBG -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard2">
+  <div class="game-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/pubg-logo.jpg" class="card-img-top pubgimg" alt="PUBG" style="background-size: cover;">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">PUBG</h5>
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<!-- GTA V -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard3" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/gta5-logo.png"  class="card-img-top" alt="GTA V">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">GTA V</h5>
+        <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- Free Fire -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/freefire-logo2.jpg"  class="card-img-top" alt="Free Fire">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Free Fire</h5>
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- Minecraft -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard5" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+  <div class="game-card">  
+    <div class="card-overlay">
+    <div class="overlay-text">Download</div>
+    <div class="watermark">Mortalz</div>
+  </div>
+    <a href="">
+    <img src="Assets/Images/minecraft-logo.jpg"  class="card-img-top" alt="Minecraft">
+    </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Minecraft</h5>
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<!-- Roblox -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard6" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/roblox-logo.jpg"  class="card-img-top" alt="Roblox">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Roblox</h5>
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- Read Dead Redemption II -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard7" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/rdr2-logo.jpg"  class="card-img-top" alt="Read Dead Redemption II">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">RDR II</h5>
+        <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- CSGO -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard8" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/csgo-logo.jpg"  class="card-img-top" alt="CSGO">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">CSGO</h5>
+
+
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+<!-- COD -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard9">
+  <div class="game-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/callofduty-logo.jpg"  class="card-img-top" alt="COD">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Call of Duty</h5>
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- Assassin's Creed -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard10" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/assasinscreed-logo.jpg"  class="card-img-top" alt="Assassin's Creed">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Assassin's Creed</h5>
+        <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard11" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/asphalt-logo.jpg"  class="card-img-top" alt="Asphalt 9">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Asphalt 9</h5>
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- Vice City  -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard12" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/gtavicecity-logo.jpg"  class="card-img-top" alt="GTA Vice City">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">GTA Vice City</h5>
+        <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- RE 4  -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard13" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/re4-logo.jpg"  class="card-img-top" alt="Resident Evil 4">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Resident Evil 4</h5>
+        <span class="badge hot-badge horror-badge">HORROR</span>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- RE 4 Remake -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard14" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/re4remake-logo.jpg"  class="card-img-top" alt="Resident Evil 4 Remake">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">RE 4 Remake</h5>
+        <span class="badge hot-badge horror-badge">HORROR</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- RE 7 -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard15" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/re7-logo.jpg"  class="card-img-top" alt="Resident Evil 7">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Resident Evil 7</h5>
+        <span class="badge hot-badge horror-badge">HORROR</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- Dead By Daylight -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard16" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/deadbydaylight-logo.jpg"  class="card-img-top" alt="Dead By Daylight">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">DBD</h5>
+        <span class="badge hot-badge horror-badge">HORROR</span>
+    </div>
+  </div>
+</div>
+
+
+</div>
+
+
+
+
+<div class="container-fluid free-games">
+
+<h1 class="sec2-hdg res-hdg" style="padding-bottom: 15px !important; padding-top: 125px !important; font-size: 50px !important;" data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom">Free Games</h1>
+<p class="sec1-pera" style="padding-top: 0px !important;" data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="200">Play Unlimited , No Cost, Just Fun</p>
+  <div class="row mt-5">
+
+<!-- Age of Empire -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard17" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/ageofempire-lgoo.jpg" class="card-img-top" alt="Age of Empire">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Age of Empire</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<!-- PvZ -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard18" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/pvz-logo.jpg" class="card-img-top" alt="PvZ">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Plant vs Zombies</h5>
+      <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- IGI I -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard19" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/igi1-logo.jpg" class="card-img-top" alt="IGI I">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">IGI I</h5>
+      <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- COD 2 -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard20" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/cod2-logo.jpg" class="card-img-top" alt="COD 2">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Call of Duty WWII</h5>
+      <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- Need for Speed -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/needforspeed-logo.jpg" class="card-img-top" alt="Need for Speed">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Need for Speed</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- Among Us -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="shadow game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/amongus-logo.png" class="card-img-top" alt="Among Us">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Among Us</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+<!-- PPTC 1 -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/pptc1-logo.jpg" class="card-img-top" alt="PPTC 1">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Poppy Chapter 1</h5>
+      <span class="badge hot-badge horror-badge">HORROR</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- Metal Slug 1 -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/metalslug1-logo.jpg" class="card-img-top" alt="Metal Slug 1">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Metal Slug 1</h5>
+      <span class="badge hot-badge story-badge">Story</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- Max Payne 2 -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/maxpayne-logo.jpg" class="card-img-top" alt="Max Payne 2">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Max Payne 2</h5>
+      <span class="badge hot-badge story-badge">Story</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- Geometry Dash -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/geometry-logo.jpg" class="card-img-top" alt="Geometry Dash">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Geometry Dash</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- Far Cry 6 -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/farcry-logo.jpg" class="card-img-top" alt="Far Cry 6">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Far Cry 6</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- 8 Ball Pool -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/8ballpool-logo.jpg" class="card-img-top" alt="8 Ball Pool">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">8 Ball Pool</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- COC -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/coc-logo.jpg" class="card-img-top" alt="Clash of Clans">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Clash of Clans</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+<!-- Granny -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/granny-logo3.jpg" class="card-img-top" alt="Granny">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Granny</h5>
+      <span class="badge hot-badge horror-badge">HORROR</span>
+    </div>
+  </div>
+</div>
+
+<!-- Subway Surfers -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/subways-logo.jpg" class="card-img-top" alt="Subway Surfers">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Subway Surfers</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+<!-- Evil Nun -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/evilnun-logo.jpg" class="card-img-top" alt="Evil Nun">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Evil Nun</h5>
+      <span class="badge hot-badge horror-badge">HORROR</span>
+    </div>
+  </div>
+</div>
+
+<!-- IGI II -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/igi2-logo.jpg" class="card-img-top" alt="IGI II">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">IGI II</h5>
+      <span class="badge hot-badge story-badge">Story</span>
+    </div>
+  </div>
+</div>
+
+<!-- Hitman -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/hitman.jpg" class="card-img-top" alt="Hitman">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Hitman</h5>
+      <span class="badge hot-badge story-badge">Story</span>
+    </div>
+  </div>
+</div>
+
+<!-- Valorant -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/valo-logo.jpg" class="card-img-top" alt="Valorant">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Valorant</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+<!-- Fortnite -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon free">FREE</span>
+      <a href="">
+        <img src="Assets/Images/fortnite-logo.jpg" class="card-img-top" alt="Fortnite">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Fortnite</h5>
+      <span class="badge hot-badge story-badge">Story</span>
+    </div>
+  </div>
+</div>
+
+ </div>
+
+
+<!-- free-games closed -->
+
+ </div>
+
+
+
+
+<div style="padding: 0% !important;" class="container-fluid piad-games">
+  <h1 class="sec2-hdg res-hdg paid-hdg" style="padding-bottom: 15px !important; padding-top: 30px !important; font-size: 50px !important;" data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="0">Paid Games</h1>
+<p class="sec1-pera pb-3" style="padding-top: 0px !important;" data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="200">Play Unlimited , with Cost, Extra Fun</p>
+
+  <div class="row mt-5">
+<!-- COD Black Ops 6 -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/codblack6-logo.webp" class="card-img-top" alt="COD Black Ops 6">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">COD Black Ops 6</h5>
+      <span class="badge hot-badge story-badge">Story</span>
+    </div>
+  </div>
+</div>
+
+<!-- Poppy Chapter II -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/pptc2-logo.jpg" class="card-img-top" alt="Poppy Chapter II">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Poppy Chapter II</h5>
+      <span class="badge hot-badge horror-badge">HORROR</span>
+    </div>
+  </div>
+</div>
+
+<!-- Ranch Simulator -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/ranchsimulator-logo.jpg" class="card-img-top" alt="Ranch Simulator">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Ranch Simulator</h5>
+      <span class="badge hot-badge story-badge">Story</span>
+    </div>
+  </div>
+</div>
+
+<!-- Stumble Guys -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/stumbleguys-logo.jpg" class="card-img-top" alt="Stumble Guys">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Stumble Guys</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+    <!-- GTA VI -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard1">
+  <div class="game-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/gta6-logo.jpg" class="card-img-top" alt="GTA VI">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">GTA VI</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+
+  </div>
+</div>
+
+<!-- PUBG -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard2" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/pubg-logo.jpg" class="card-img-top pubgimg" alt="PUBG" style="background-size: cover;">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">PUBG</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+<!-- GTA V -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard3" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/gta5-logo.png" class="card-img-top" alt="GTA V">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">GTA V</h5>
+      <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+<!-- Free Fire -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/freefire-logo2.jpg" class="card-img-top" alt="Free Fire">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Free Fire</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+<!-- Minecraft -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard5" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/minecraft-logo.jpg" class="card-img-top" alt="Minecraft">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Minecraft</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+<!-- Roblox -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard6" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/roblox-logo.jpg" class="card-img-top" alt="Roblox">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Roblox</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+<!-- Read Dead Redemption II -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard7" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/rdr2-logo.jpg" class="card-img-top" alt="Read Dead Redemption II">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">RDR II</h5>
+      <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+<!-- CSGO -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard8" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/csgo-logo.jpg" class="card-img-top" alt="CSGO">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">CSGO</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+<!-- COD -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard9" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/callofduty-logo.jpg" class="card-img-top" alt="COD">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Call of Duty</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+<!-- Assassin's Creed -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard10" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/assasinscreed-logo.jpg" class="card-img-top" alt="Assassin's Creed">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Assassin's Creed</h5>
+      <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+<!-- Asphalt 9 -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard11" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/asphalt-logo.jpg" class="card-img-top" alt="Asphalt 9">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Asphalt 9</h5>
+      <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+<!-- Vice City -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard12" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/gtavicecity-logo.jpg" class="card-img-top" alt="GTA Vice City">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">GTA Vice City</h5>
+      <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+<!-- RE 4 -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard13" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/re4-logo.jpg" class="card-img-top" alt="Resident Evil 4">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Resident Evil 4</h5>
+      <span class="badge hot-badge horror-badge">HORROR</span>
+    </div>
+  </div>
+</div>
+
+<!-- RE 4 Remake -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard14" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/re4remake-logo.jpg" class="card-img-top" alt="Resident Evil 4 Remake">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">RE 4 Remake</h5>
+      <span class="badge hot-badge horror-badge">HORROR</span>
+    </div>
+  </div>
+</div>
+
+<!-- RE 7 -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard15" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/re7-logo.jpg" class="card-img-top" alt="Resident Evil 7">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Resident Evil 7</h5>
+      <span class="badge hot-badge horror-badge">HORROR</span>
+    </div>
+  </div>
+</div>
+
+<!-- Dead By Daylight -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard16" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+
+    <div class="card-img-wrapper">
+      <span class="ribbon paid">PAID</span>
+      <a href="">
+        <img src="Assets/Images/deadbydaylight-logo.jpg" class="card-img-top" alt="Dead By Daylight">
+      </a>
+    </div>
+
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">DBD</h5>
+      <span class="badge hot-badge horror-badge">HORROR</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+<!-- row -->
+</div>
+<!-- paid game -->
+</div>
+
+<!-- section2 -->
+</div>
+<script>
+function searchGames() {
+  let input = document.getElementById("gameSearch").value.toLowerCase();
+  let games = document.querySelectorAll(".game-card");
+
+  games.forEach(game => {
+    let title = game.querySelector(".card-title").innerText.toLowerCase();
+
+    if (title.includes(input)) {
+      game.parentElement.style.display = "block";
+    } else {
+      game.parentElement.style.display = "none";
+    }
+  });
+}
+</script>
+
+<div class="section-divider"></div>
+
+<div class="container-fluid bg-dark text-white pt-5 pb-4">
+  <div class="container-fluid footin" style="margin-bottom: 100px !important;">
+    <div class="row">
+
+      <!-- Contact -->
+      <div class="col-lg-4 col-md-6 mb-4 col-8" id="leftsidefooter">
+        <h3 class="fw-bold pb-4" style="font-family: gamestyle;">Contact Us</h3>
+        <p style="font-weight: 600;"><i class="bi bi-telephone-fill"></i> +92 3194725035</p>
+        <p style="font-weight: 600;"><i class="bi bi-geo-alt-fill"></i> Korangi 5 1/2 D-496</p>
+        <p style="font-weight: 600;"><i class="bi bi-envelope-fill"></i> topmuneeb@gmail.com</p>
+        <p style="font-weight: 600;font-family: gamestyle;"><i class="bi bi-globe2"></i> mortalz</p>
+      </div>
+
+      <!-- Links -->
+      <div class="col-lg-4 mb-4" id="ql">
+        <h3 class="fw-bold pb-4" style="font-family: gamestyle;">Quick Links</h3>
+        <ul class="list-unstyled" style="font-size: 16px; font-weight: 600;font-family: gamestyle;">
+          <li class=""><a href="games.html" class="text-white text-decoration-none">Games</a></li>
+          <li class="pt-2"><a href="store.html" class="text-white text-decoration-none">Store</a></li>
+          <li class="pt-2"><a href="tournaments.html" class="text-white text-decoration-none">Tournaments</a></li>
+          <li class="pt-2"><a href="about.html" class="text-white text-decoration-none">About</a></li>
+
+
+        </ul>
+      </div>
+
+      <!-- Latest -->
+      <div class="col-lg-4 col-md-6 mb-4 col-4">
+        <h3 class="fw-bold pb-4" style="font-family: gamestyle;">Follow Us</h3>
+        <div class="d-flex gap-2 mt-2 social-icons2">
+          <a href="#"><i class="bi bi-facebook fs-4 text-white"></i></a>
+          <a href="#"><i class="bi bi-whatsapp fs-4 text-white"></i></a>
+          <a href="#"><i class="bi bi-youtube fs-4 text-white"></i></a>
+          <a href="#"><i class="bi bi-instagram fs-4 text-white"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="border-light" />
+  
+    <div class="text-center cpdiv mt-3" style="font-family: gamestyle; margin-bottom: 30px !important;">
+      <p class="mb-2"><span class="text-white" style="font-family: gamestyle;">Copyright</span> © <span class="text-white" style="font-family: gamestyle;">Mortalz .</span> <span class="text-white ps-3" style="font-family: gamestyle;word-spacing: 4px;"> All Rights are Reserved</span></p>
+      <p class="mb-0" style="display: inline-block; display: inline;"><span class="text-white pe-1" style="font-family: gamestyle; word-spacing: 8px;">This site is Developed by</span> </p>
+
+<span data-aos="fade-up" data-aos-delay="1000" data-aos-duration="1000" data-aos-offset="70">M</span><span data-aos="fade-up" data-aos-delay="1100" data-aos-duration="1000" data-aos-offset="70">u</span><span data-aos="fade-up" data-aos-delay="1200" data-aos-duration="1000" data-aos-offset="70">n</span><span data-aos="fade-up" data-aos-delay="1300" data-aos-duration="1000" data-aos-offset="70">e</span><span data-aos="fade-up" data-aos-delay="1400" data-aos-duration="1000" data-aos-offset="70">e</span><span data-aos="fade-up" data-aos-delay="1500" data-aos-duration="1000" data-aos-offset="70">b</span>
+<span data-aos="fade-up" data-aos-delay="1600" data-aos-duration="1000" data-aos-offset="70">&nbsp;</span><span data-aos="fade-up" data-aos-delay="1700" data-aos-duration="1000" data-aos-offset="70">U</span><span data-aos="fade-up" data-aos-delay="1800" data-aos-duration="1000" data-aos-offset="70">r</span><span data-aos="fade-up" data-aos-delay="900" data-aos-offset="70">&nbsp;</span><span data-aos="fade-up" data-aos-delay="1900" data-aos-duration="1000" data-aos-offset="70">R</span><span data-aos="fade-up" data-aos-delay="2000" data-aos-duration="1000" data-aos-offset="70">e</span><span data-aos="fade-up" data-aos-delay="2100" data-aos-duration="1000" data-aos-offset="70">h</span><span data-aos="fade-up" data-aos-delay="2200" data-aos-duration="1000" data-aos-offset="70">m</span><span data-aos="fade-up" data-aos-delay="2300" data-aos-duration="1000" data-aos-offset="70">a</span><span data-aos="fade-up" data-aos-delay="2400" data-aos-duration="1000" data-aos-offset="70">n</span>
+
+
+    </div>
+  </div>
+
+
+
+
+
+<script>
+AOS.init({
+    once: true, 
+    offset: 120,
+    duration: 800,
+    easing: 'ease-in-out'
+  });
+</script>
+
+</body>
+
+</html>

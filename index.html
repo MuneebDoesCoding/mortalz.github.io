@@ -1,0 +1,1559 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mortalz</title>
+
+  <!-- Main Stylesheets -->
+  <link rel="stylesheet" href="Assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="Assets/css/style.css">
+  <link rel="stylesheet" href="Assets/icons/css/all.min.css">
+  <link rel="stylesheet" href="Assets/Hover-master/css/hover-min.css">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Scripts -->
+  <!-- <script src="Assets/js/jquery-3.7.1.min.js"></script> -->
+  <script src="Assets/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0.0/jquery.counterup.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+
+
+<style>
+@media (max-width: 500px) {
+  .res-hdg {
+    font-size: 20px !important;
+  }
+  .res-pera {
+    font-size: 10px !important;
+  }
+}
+
+@media (max-width: 450px) {
+  .res-hdg {
+    font-size: 15px;
+  }
+
+  .title-assassin{
+    font-size: 13px !important;
+  }
+}
+
+@media (max-width: 575px) {
+
+.overlay-text{
+  font-size: 16px !important;
+}
+
+.card-img-top {
+    height: 200px;
+  }
+}
+
+
+@media (max-width: 769px) {
+  nav {
+    justify-content: center;
+  }
+
+  .card-title{
+    font-size: 17px;
+}
+
+}
+
+
+
+@media (max-width: 800px) {
+  nav {
+    justify-content: center;
+  }
+
+}
+
+
+@media (max-width: 850px) {
+
+  
+}
+@media (max-height: 700px) {
+  .sec1-hdg {
+    padding-top: 18rem;
+    font-size: 35px;
+  }
+
+  .sec1-pera {
+    font-size: 14px;
+  }
+
+  .logo {
+    width: 250px;
+    height: 100px;
+  }
+}
+
+@media (max-width: 991px) {
+  .res-hdg{
+    font-size: 35px;
+  }
+  .res-pera{
+    font-size: 15px;
+  }
+  .logo{
+    bottom: 40px;
+    left: -20px !important;
+}
+
+
+  #ql{
+    display: none;
+  }
+  
+
+  #gamecard6,#gamecard10,#gamecard14,#gamecard13,#gamecard17,#gamecard18{
+    display: none !important;
+  }
+
+  
+  #gamecard6-2,#gamecard10-2,#gamecard14-2,#gamecard13-2,#gamecard17-2,#gamecard18-2{
+    display: block !important;
+  }
+}
+
+@media (max-width: 1199px) {
+
+  .nav-links-col {
+    display: none !important;
+  }
+  .menu-toggle {
+    display: block !important;
+    position: absolute;
+    right: 60px;
+    bottom: 30px;
+  }
+  .social-icons{
+    display: none !important;
+  }
+  .login-btn{
+    display: none;
+
+}
+.upname{
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 992px) {
+
+  .tournament-heading{
+    font-size: 3rem;
+
+  }
+  .bloghdg {
+    font-size: 3rem;
+  }
+
+
+  .upcoming-heading{
+    font-size: 2rem;
+
+  }
+  .upname{
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .res-hdg {
+    font-size: 28px;
+  }
+  .res-pera {
+    font-size: 13px;
+  }
+
+  .cpdiv{
+    font-size: 11px;
+  }
+  
+.logo{
+  height: 110px;  
+  width: 250px;
+}
+
+.footin{
+  margin-bottom: 100px !important;
+}
+
+
+
+  
+
+nav .nav-links {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+  .auth-buttons {
+    display: none; 
+  }
+
+
+}
+@media (max-width: 700px) {
+
+
+}
+
+@media (max-width: 600px) {
+
+
+
+}
+
+
+@media (max-width: 576px) {
+
+
+
+}
+@media (max-width: 500px) {
+
+
+
+}
+@media (max-width: 1400px) {
+
+}
+
+</style>
+
+<script> 
+  $(document).ready(function(){
+      $(".more-btn").click(function(){
+          $("#row2").css("display", "flex").hide().fadeIn(300);
+          $(".more-btn").fadeOut(300);
+      });
+  });
+
+  $(document).ready(function(){
+      $(".more-btn2").click(function(){
+          $("#row3").css("display", "flex").hide().fadeIn(300);
+          $(".more-btn2").fadeOut(300);
+      });
+  });
+
+  $(document).ready(function(){
+      $(".more-btn3").click(function(){
+        $("#row2, #row3").fadeOut(300);
+          $(".more-btn3").fadeOut(300);
+          $(".more-btn").fadeIn(300);
+      });
+  });
+
+
+
+
+</script>
+
+   
+</head>
+<body>
+  
+  <div class="overlay"></div>
+
+  <div class="content">
+
+<div class="container-fluid backfluid">
+  <div class="gradient-overlay"></div>
+  <div class="container-fluid mainfluid">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <div class="row w-100 align-items-center">
+          
+          <div class="col-11 col-md-11 col-lg-6 col-xl-2 d-flex align-items-center">
+            <a class="navbar-brand text-white fw-bold" href="index.html">
+              <img src="Assets/Images/logo.png" class="me-2 mt-2 logo">
+            </a>
+          </div>
+    
+          <div class="col-12 col-lg-8 col-xl-8 d-flex justify-content-center nav-links-col">
+            <ul class="navbar-nav d-flex flex-row gap-3 myul">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="games.html">Games</a></li>
+              <li class="nav-item"><a class="nav-link" href="store.html">Store</a></li>
+              <li class="nav-item"><a class="nav-link" href="tournaments.html">Tournaments</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+ 
+            </ul>
+
+            
+          </div>
+    
+          <div class="col-1 col-md-1 col-lg-6 col-xl-2 text-end">
+            
+            <div class="justify-content-end align-items-center flex-column flex-lg-row">
+
+              <div class="social-icons d-flex mt-2 navicnsdiv">
+
+                <a style="text-decoration: none; margin-left:30px !important ;" href="https://facebook.com" target="_blank" data-aos="fade-right" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="200"><i class="fab fa-facebook-f"></i></a>
+                <a style="text-decoration: none;" href="https://twitter.com" target="_blank" data-aos="fade-right" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="300"><i class="fab fa-twitter"></i></a>
+                <a style="text-decoration: none;" href="https://youtube.com" target="_blank" data-aos="fade-right" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="400"><i class="fab fa-youtube"></i></a>
+            
+              </div>
+
+              <a href="login.html" style="text-decoration: none;"><button class="login-btn hvr-bounce-to-top" data-aos="fade-left" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="300">Login / Sign Up</button></a> 
+              
+              <button class="menu-toggle d-inline-block d-xl-none mt-2" onclick="toggleSideMenu()">
+                <i class="fas fa-bars"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+ <div class="side-menu" id="sideMenu">
+  <span class="close-btn" onclick="toggleSideMenu()">×</span>
+  <ul style="font-family: gamestyle;">
+    <li class="nav-item side-list mt-5"><a class="nav-link side-a" href="index.html">Home</a></li>
+    <li class="nav-item side-list"><a class="nav-link side-a" href="games.html">Games</a></li>
+    <li class="nav-item side-list"><a class="nav-link side-a" href="store.html">Store</a></li>
+    <li class="nav-item side-list"><a class="nav-link side-a" href="tournaments.html">Tournaments</a></li>
+    <li class="nav-item side-list"><a class="nav-link side-a" href="about.html">About</a></li>
+    <li class="nav-item side-list"><a class="nav-link side-a" href="contact.html">Contact</a></li>
+  </ul>
+  <a href="login.html"><button style="font-family: gamestyle; font-size: 12px;" class="login-btn2 mt-3">Login / Sign Up</button></a>
+
+</div>
+<div class="txt-div">
+  <h1 class="sec1-hdg res-hdg" data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="200">Life is Better with Games</h1>
+  <p class="sec1-pera res-pera" data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="500">Join the World of Legends</p>
+</div>
+
+<script>
+  function toggleSideMenu() {
+    document.getElementById('sideMenu').classList.toggle('show');
+  }
+
+</script>
+
+
+  </div>
+  <div class="gradient-line"></div>
+  <!-- backfluid -->
+  </div>
+    <!-- content -->
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="container-fluid section2">
+
+
+<h1 class="sec2-hdg res-hdg" data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom">Latest & Trending Games</h1>
+
+<div class="row mt-5 mb-5">
+
+
+  
+
+<!-- GTA VI -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard1">
+  <div class="game-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/gta6-logo.jpg"  class="card-img-top" alt="GTA VI">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">GTA VI</h5>
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- PUBG -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard2">
+  <div class="game-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/pubg-logo.jpg" class="card-img-top pubgimg" alt="PUBG" style="background-size: cover;">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">PUBG</h5>
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<!-- GTA V -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard3" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/gta5-logo.png"  class="card-img-top" alt="GTA V">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">GTA V</h5>
+        <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- Free Fire -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/freefire-logo2.jpg"  class="card-img-top" alt="Free Fire">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Free Fire</h5>
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- Minecraft -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard5" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+  <div class="game-card">  
+    <div class="card-overlay">
+    <div class="overlay-text">Download</div>
+    <div class="watermark">Mortalz</div>
+  </div>
+    <a href="">
+    <img src="Assets/Images/minecraft-logo.jpg"  class="card-img-top" alt="Minecraft">
+    </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Minecraft</h5>
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<!-- Roblox -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard6" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/roblox-logo.jpg"  class="card-img-top" alt="Roblox">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Roblox</h5>
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- Read Dead Redemption II -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard7" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/rdr2-logo.jpg"  class="card-img-top" alt="Read Dead Redemption II">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">RDR II</h5>
+        <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- CSGO -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard8" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/csgo-logo.jpg"  class="card-img-top" alt="CSGO">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">CSGO</h5>
+
+
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+<!-- COD -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard9">
+  <div class="game-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/callofduty-logo.jpg"  class="card-img-top" alt="COD">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Call of Duty</h5>
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- Assassin's Creed -->
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard10" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/assasinscreed-logo.jpg"  class="card-img-top" alt="Assassin's Creed">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Assassin's Creed</h5>
+        <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard12" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/gtavicecity-logo.jpg"  class="card-img-top" alt="GTA Vice City">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">GTA Vice City</h5>
+        <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- RE 4  -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard13" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/re4-logo.jpg"  class="card-img-top" alt="Resident Evil 4">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Resident Evil 4</h5>
+        <span class="badge hot-badge horror-badge">HORROR</span>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- RE 4 Remake -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard14" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/re4remake-logo.jpg"  class="card-img-top" alt="Resident Evil 4 Remake">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">RE 4 Remake</h5>
+        <span class="badge hot-badge horror-badge">HORROR</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- RE 7 -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard15" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/re7-logo.jpg"  class="card-img-top" alt="Resident Evil 7">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Resident Evil 7</h5>
+        <span class="badge hot-badge horror-badge">HORROR</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- Dead By Daylight -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard16" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/deadbydaylight-logo.jpg"  class="card-img-top" alt="Dead By Daylight">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">DBD</h5>
+        <span class="badge hot-badge horror-badge">HORROR</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- Age of Empire -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard17" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/ageofempire-lgoo.jpg"  class="card-img-top" alt="Age of Empire">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Age of Empire</h5>
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- PvZ -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard18" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/pvz-logo.jpg"  class="card-img-top" alt="PvZ">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Plant vs Zombies</h5>
+        <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- IGI I -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard19" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/igi1-logo.jpg"  class="card-img-top" alt="IGI I">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">IGI I</h5>
+        <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- COD 2 -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" id="gamecard20" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">
+  <div class="game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/cod2-logo.jpg"  class="card-img-top" alt="COD 2">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title title-assassin">Call of Duty WWII</h5>
+        <span class="badge hot-badge story-badge">STORY</span>
+    </div>
+  </div>
+</div>
+
+<!-- Among Us -->
+
+<div class="col-lg-3 col-md-6 col-6 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+  <div class="shadow game-card">
+    <div class="card-overlay">
+      <div class="overlay-text">Download</div>
+      <div class="watermark">Mortalz</div>
+    </div>
+    <a href="">
+    <img src="Assets/Images/amongus-logo.png"  class="card-img-top" alt="Among Us">
+  </a>
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <h5 class="card-title">Among Us</h5>
+        <span class="badge hot-badge">HOT</span>
+    </div>
+  </div>
+</div>
+
+<!-- row closed-->
+</div>
+
+
+  <!-- section2 -->
+</div>
+
+
+
+
+<div class="container-fluid blog-section">
+  
+  <h1 class="bloghdg res-hdg" style=" letter-spacing: 1px;" data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom">Game News & Updates</h1>
+  <div class="blog-container" style="padding: 0px !important; margin-bottom: 50px;">
+
+<div class="row" style="margin: 0px !important; padding: 0px !important;">
+
+    <div class="col-lg-4 col-md-6 col-12 mt-5 blog-card">
+      <img src="Assets/Images/gta6-logo.jpg" alt="GTA VI News">
+      <div class="blog-content">
+        <h3>GTA VI Release Date Leaked!</h3>
+        <p>Rockstar insiders hint at a surprise early launch. Here’s everything you need to know...</p>
+        <a href=""><button class="btn-purple hvr-bounce-to-top">Read More</button></a>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6 col-12 mt-5 blog-card">
+      <img src="Assets/Images/pubg-logo.jpg" alt="PUBG Update">
+      <div class="blog-content">
+        <h3>PUBG Mobile Mega Update 3.9</h3>
+        <p>New map, weapons & futuristic vehicles! Update now and dominate the battleground.</p>
+        <a href=""><button class="btn-purple hvr-bounce-to-top">Read More</button></a>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6 col-12 mt-5 blog-card">
+      <img src="Assets/Images/minecraft-logo.jpg" alt="Minecraft News">
+      <div class="blog-content">
+        <h3>Minecraft Gets Ray Tracing Support</h3>
+        <p>Latest patch brings hyper-realistic lighting for Bedrock edition. Check it out!</p>
+        <a href=""><button class="btn-purple hvr-bounce-to-top">Read More</button></a>
+      </div>
+    </div>
+
+
+
+    <div class="col-lg-4 col-md-6 col-12 mt-5 blog-card">
+      <img src="Assets/Images/freefire-logo2.jpg" alt="Free fire News">
+      <div class="blog-content">
+        <h3>Free Fire Mega Update</h3>
+        <p>New ranked rewards, tactical gear, and a reworked Bermuda map — gear up and climb the leaderboard now!</p>
+        <a href=""><button class="btn-purple hvr-bounce-to-top">Read More</button></a>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6 col-12 mt-5 blog-card">
+      <img src="Assets/Images/csgo-logo.jpg" alt="PUBG Update">
+      <div class="blog-content">
+        <h3>CS:GO 2.0 Beta Now Live!</h3>
+        <p>Source 2 engine, upgraded smoke mechanics, and real-time lighting — classic gameplay, next-gen power!</p>
+        <a href=""><button class="btn-purple hvr-bounce-to-top">Read More</button></a>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6 col-12 mt-5 blog-card">
+      <img src="Assets/Images/re7-logo.jpg" alt="Minecraft News">
+      <div class="blog-content">
+        <h3>Resident Evil 4 Remake Gets New DLC!</h3>
+        <p>Survive brutal horror with fresh weapons, expanded storyline, and terrifying new enemies in ‘Separate Ways’!</p>        
+        <a href=""><button class="btn-purple hvr-bounce-to-top">Read More</button></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- blog section -->
+</div>
+
+
+
+
+<div class="container-fluid promo-section">
+  <div class="row">
+    <div class="col-12">
+  <div class="promo-content">
+    <h1 class="offhdg res-hdg pt-2">🕹️ Epic Deals Unlocked: 50% OFF</h1>
+    <p class="offp res-pera">Limited Time Loot Drop – Don’t Miss Out!</p>
+    <button class="btn-shop hvr-bounce-to-top">Grab the Deal!</button>
+
+  </div>
+</div>
+
+</div>
+
+<!-- section3 -->
+</div>
+
+<section class="container-fluid section3 stats-section">
+  <div class="container">
+    <h1 class="stats-heading res-hdg pt-2 pb-3">Player Dashboard</h1>
+    <div class="row text-center">
+
+      <div class="col-md-3 col-6 mb-5 stat-box">
+        <h1 class="counter" id="number1" data-target="70000"><span class="number">0</span><span class="plus">+</span></h1>
+        <p>Total Games</p>
+      </div>
+
+      <div class="col-md-3 col-6 mb-5 stat-box">
+        <h1 class="counter" id="number2" data-target="150000"><span class="number">0</span><span class="plus">+</span></h1>
+        <p>Users</p>
+      </div>
+
+      <div class="col-md-3 col-6 mb-5 stat-box">
+          <h1 class="counter" id="number3" data-target="2000"><span class="number">0</span><span class="plus">+</span></h1>
+
+        <p>Tournaments</p>
+      </div>
+
+      <div class="col-md-3 col-6 mb-5 stat-box">
+            <h1 class="counter" id="number4" data-target="100000"><span class="number">0</span><span class="plus">+</span></h1>
+
+        <p>Downloads</p>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- section3 -->
+</section>
+
+
+
+  <script>
+const counters = document.querySelectorAll('.counter');
+
+const formatNumber = (num) => {
+  return num.toLocaleString();
+};
+
+const startCounter = (counter) => {
+  const target = +counter.getAttribute('data-target');
+  const numberEl = counter.querySelector('.number');
+  let count = 0;
+  const speed = 150;
+
+  const update = () => {
+    const inc = target / speed;
+
+    if (count < target) {
+      count += inc;
+      numberEl.textContent = formatNumber(Math.floor(count));
+      requestAnimationFrame(update);
+    } else {
+      numberEl.textContent = formatNumber(target);
+    }
+  };
+
+  update();
+};
+
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      startCounter(entry.target);
+      observer.unobserve(entry.target); 
+    }
+  });
+}, { threshold: 0.6 });
+
+counters.forEach(counter => observer.observe(counter));
+</script>
+
+
+
+<div class="container-fluid section4 upcoming-section">
+  <div class="container">
+    <h2 class="upcoming-heading res-hdg">🚀 Upcoming Game Releases</h2>
+
+    <div class="row justify-content-center">
+
+      <div class="col-md-4 col-sm-6 mb-5">
+        <div class="upcoming-card">
+          <h3 class="upname">GTA VI</h3>
+          <p>Releasing In:</p>
+          <div class="countdown mt-3" style="border-top: 2px solid #6a2c91; border-bottom: 2px solid #6a2c91;" data-date="2026-05-21T00:00:00">Loading ...</div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6 mb-5">
+        <div class="upcoming-card">
+          <h3 class="upname">Call of Duty: Next Strike</h3>
+          <p>Releasing In:</p>
+          <div class="countdown mt-3" style="border-top: 2px solid #6a2c91; border-bottom: 2px solid #6a2c91;" data-date="2026-06-01T00:00:00">Loading ...</div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6 mb-5">
+        <div class="upcoming-card">
+          <h3 class="upname">Resident Evil: Shadows</h3>
+          <p>Releasing In:</p>
+          <div class="countdown mt-3" style="border-top: 2px solid #6a2c91; border-bottom: 2px solid #6a2c91;" data-date="2026-12-25T00:00:00">Loading ...</div>
+        </div>
+      </div>
+
+
+      <div class="col-md-4 col-sm-6 mb-5">
+        <div class="upcoming-card">
+          <h3 class="upname">Valorant Mobile</h3>
+          <p>Releasing In:</p>
+          <div class="countdown mt-3" style="border-top: 2px solid #6a2c91; border-bottom: 2px solid #6a2c91;" data-date="2026-11-15T00:00:00">Loading ...</div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4 col-sm-6 mb-5">
+        <div class="upcoming-card">
+          <h3 class="upname">Witcher: Path of Destiny</h3>
+          <p>Releasing In:</p>
+          <div class="countdown mt-3" style="border-top: 2px solid #6a2c91; border-bottom: 2px solid #6a2c91;" data-date="2026-09-22T00:00:00">Loading ...</div>
+        </div>
+      </div>
+      
+      <div class="col-md-4 col-sm-6 mb-5">
+        <div class="upcoming-card">
+          <h3 class="upname">Cyberpunk 2077: Reboot</h3>
+          <p>Releasing In:</p>
+          <div class="countdown mt-3" style="border-top: 2px solid #6a2c91; border-bottom: 2px solid #6a2c91;" data-date="2026-12-23T00:00:00">Loading ...</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- section4 -->
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const countdowns = document.querySelectorAll('.countdown');
+
+  countdowns.forEach(countdownEl => {
+    const releaseDate = new Date(countdownEl.getAttribute('data-date')).getTime();
+
+    const updateCountdown = () => {
+      const now = new Date().getTime();
+      const distance = releaseDate - now;
+
+      if (distance <= 0) {
+        countdownEl.textContent = "Released 🎉";
+        clearInterval(timer);
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      countdownEl.textContent = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+    };
+
+    updateCountdown(); // initial call
+    const timer = setInterval(updateCountdown, 1000); // update every second
+  });
+});
+</script>
+
+<div class="container-fluid section5 review-section" style="padding: 0px !important;">
+  <div class="container-fluid" style="padding: 0px !important;">
+    <h2 class="review-heading res-hdg" data-aos="fade-down" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="200">Gamer Reviews</h2>
+
+    <div id="reviewCarousel" class="carousel slide mt-5" data-bs-ride="carousel" data-bs-interval="4000" style="padding: 0px !important;">
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="row text-center">
+
+            <div class="col-md-4 mb-4">
+              <div class="review-card">
+                <img height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/boyuserimg.jpg" alt="User 1" />
+                <h5>Muneeb</h5>
+                <p>"This hub is lit 🔥! Found all my favorite games & news in one place."</p>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="review-card">
+                <img  height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/boyuserimg.jpg" alt="User 2">
+                <h5>Ayaan</h5>
+                <p>"Love the countdowns & the design. Feels like a gaming portal!"</p>
+                <div class="stars">⭐⭐⭐⭐</div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="review-card">
+                <img height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/boyuserimg.jpg" alt="User 3">
+                <h5>Amaan</h5>
+                <p>"Great tournament listings. I’m definitely joining the PUBG event!"</p>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="row text-center">
+
+            <div class="col-md-4 mb-4">
+              <div class="review-card">
+                <img  height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/girluserimg.png" alt="User 4">
+                <h5>Ibad</h5>
+                <p>"Animations are smooth and the UI is 🔥🔥🔥. 10/10!"</p>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="review-card">
+                <img  height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/boyuserimg.jpg" alt="User 5">
+                <h5>Saad</h5>
+                <p>"Wasn’t expecting this to be so smooth. Fast and responsive."</p>
+                <div class="stars">⭐⭐⭐⭐</div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="review-card">
+                <img  height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/girluserimg.png" alt="User 6">
+                <h5>Rayan</h5>
+                <p>"Best game hub I’ve seen so far. Countdown feature is my fav!"</p>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                  <div class="row text-center">
+        
+                    <div class="col-md-4 mb-4">
+                      <div class="review-card">
+                        <img  height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/girluserimg.png" alt="User 4">
+                        <h5>Ashhad</h5>
+                        <p>"Animations are smooth and the UI is 🔥🔥🔥. 10/10!"</p>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                      </div>
+                    </div>
+        
+                    <div class="col-md-4 mb-4">
+                      <div class="review-card">
+                        <img  height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/boyuserimg.jpg" alt="User 5">
+                        <h5>Ariyan</h5>
+                        <p>"Wasn’t expecting this to be so smooth. Fast and responsive."</p>
+                        <div class="stars">⭐⭐⭐⭐</div>
+                      </div>
+                    </div>
+        
+                    <div class="col-md-4 mb-4">
+                      <div class="review-card">
+                        <img  height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/girluserimg.png" alt="User 6">
+                        <h5>Ahsan</h5>
+                        <p>"Best game hub I’ve seen so far. Countdown feature is my fav!"</p>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                      </div>
+                    </div>
+        
+                  </div>
+                </div>
+
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev justify-content-start" type="button" data-bs-target="#reviewCarousel" data-bs-slide="prev">
+        <span class="slider-btn">❮</span>
+
+      </button>
+
+      <button class="carousel-control-next justify-content-end" type="button" data-bs-target="#reviewCarousel" data-bs-slide="next">
+        <span class="slider-btn">❯</span>
+      </button>
+
+    </div>
+  </div>
+</div>
+
+
+<div class="container-fluid section6 gamer-slider" style="margin: 0px !important; padding: 0px !important;">
+  <div class="container-fluid" style="margin: 0px !important; padding: 0px !important;">
+
+
+    <div class="slider-wrapper">
+      <button id="prevBtn" class="slider-btn">❮</button>
+
+      <div class="slider-track" id="sliderTrack">
+        
+        <div class="slide-card mt-3 mb-5">
+          <h5>Ashhad</h5>
+          <p>"Awesome UI and smooth site, countdown feature is my fav!"</p>
+        </div>
+
+        <div class="slide-card mt-3 mb-5">
+          <h5>Ariyan</h5>
+          <p>"Very user-friendly and clean design. Loving the theme."</p>
+        </div>
+
+        <div class="slide-card mt-3 mb-5">
+          <h5>Ahsan</h5>
+          <p>"Fast loading and tournament section is 🔥🔥🔥"</p>
+        </div>
+
+        <div class="slide-card mt-3 mb-5">
+          <h5>Amaan</h5>
+          <p>"Everything feels premium. Great work!"</p>
+        </div>
+
+        <div class="slide-card mt-3 mb-5">
+          <h5>Ibad</h5>
+          <p>"Bro this is elite level design. GG!"</p>
+        </div>
+
+        <div class="slide-card mt-3 mb-5">
+          <h5>Ayaan</h5>
+          <p>"All features are working smooth even on mobile!"</p>
+        </div>
+
+      </div>
+
+      <button id="nextBtn" class="slider-btn">❯</button>
+    </div>
+  </div>
+</div>
+
+
+<script>
+  const track = document.getElementById('sliderTrack');
+  const nextBtn = document.getElementById('nextBtn');
+  const prevBtn = document.getElementById('prevBtn');
+
+  const scrollAmount = 620; // approx width of card + gap
+
+  nextBtn.onclick = () => {
+    track.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+  };
+
+  prevBtn.onclick = () => {
+    track.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+  };
+</script>
+<!-- section6 closed -->
+
+
+
+
+
+<div class="container-fluid section7 review-section" style="padding: 0px !important;">
+  <div class="container-fluid" style="padding: 0px !important;">
+
+    <div id="reviewCarousel2" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000" style="padding: 0px !important;">
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="row text-center">
+
+            <div class="col-md-4 mb-4">
+              <div class="review-card2">
+                <img height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/boyuserimg.jpg" alt="User 1" />
+                <h5>Hasnain</h5>
+                <p>"This hub is lit 🔥! Found all my favorite games & news in one place."</p>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="review-card2">
+                <img  height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/boyuserimg.jpg" alt="User 2">
+                <h5>Daniyal</h5>
+                <p>"Love the countdowns & the design. Feels like a gaming portal!"</p>
+                <div class="stars">⭐⭐⭐⭐</div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="review-card2">
+                <img height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/boyuserimg.jpg" alt="User 3">
+                <h5>Zunair</h5>
+                <p>"Great tournament listings. I’m definitely joining the PUBG event!"</p>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="row text-center">
+
+            <div class="col-md-4 mb-4">
+              <div class="review-card2">
+                <img  height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/girluserimg.png" alt="User 4">
+                <h5>Wahaj</h5>
+                <p>"Animations are smooth and the UI is 🔥🔥🔥. 10/10!"</p>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="review-card2">
+                <img  height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/boyuserimg.jpg" alt="User 5">
+                <h5>Ali</h5>
+                <p>"Wasn’t expecting this to be so smooth. Fast and responsive."</p>
+                <div class="stars">⭐⭐⭐⭐</div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="review-card2">
+                <img  height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/girluserimg.png" alt="User 6">
+                <h5>Abbas</h5>
+                <p>"Best game hub I’ve seen so far. Countdown feature is my fav!"</p>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                  <div class="row text-center">
+        
+                    <div class="col-md-4 mb-4">
+                      <div class="review-card2">
+                        <img  height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/girluserimg.png" alt="User 4">
+                        <h5>Ashhad</h5>
+                        <p>"Animations are smooth and the UI is 🔥🔥🔥. 10/10!"</p>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                      </div>
+                    </div>
+        
+                    <div class="col-md-4 mb-4">
+                      <div class="review-card2">
+                        <img  height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/boyuserimg.jpg" alt="User 5">
+                        <h5>Abdullah</h5>
+                        <p>"Wasn’t expecting this to be so smooth. Fast and responsive."</p>
+                        <div class="stars">⭐⭐⭐⭐</div>
+                      </div>
+                    </div>
+        
+                    <div class="col-md-4 mb-4">
+                      <div class="review-card2">
+                        <img  height="40px" width="40px" style="border-radius: 100%;" src="Assets/Images/girluserimg.png" alt="User 6">
+                        <h5>Mohsin</h5>
+                        <p>"Best game hub I’ve seen so far. Countdown feature is my fav!"</p>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                      </div>
+                    </div>
+        
+                  </div>
+                </div>
+
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev justify-content-start" type="button" data-bs-target="#reviewCarousel2" data-bs-slide="prev">
+        <span class="slider-btn">❮</span>
+
+       
+      </button>
+
+      <button class="carousel-control-next justify-content-end" type="button" data-bs-target="#reviewCarousel2" data-bs-slide="next">
+
+        <span class="slider-btn">❯</span>
+
+
+      </button>
+
+    </div>
+  </div>
+  <!-- section7 -->
+</div>
+
+
+
+<div class="container-fluid section8 tournament-section py-5 mt-5">
+    <h2 class="tournament-heading res-hdg text-center mb-5" data-aos="fade-down" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="00">Upcoming Tournaments</h2>
+
+  
+  <div class="container">
+
+    <div class="tournament-grid">
+
+      <!-- Card 1 -->
+       <a style="text-decoration: none;" href="" data-aos="fade-right" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="00">
+      <div class="tournament-card">
+        <div class="card-image">
+          <img src="Assets/Images/valo-logo.jpg" alt="Valorant">
+          <span class="status live">LIVE</span>
+        </div>
+
+        <div class="card-content">
+          <h3>Valorant Pro League</h3>
+          <p class="prize">Prize Pool: <span>$5,000</span></p>
+          <p class="entry">Entry Fee: Free</p>
+
+          <div class="progress-bar">
+            <div class="progress" style="width: 75%;"></div>
+          </div>
+
+          <button class="join-btn">Join Now</button>
+        </div>
+      </div>
+</a>
+      <!-- Card 2 -->
+       <a style="text-decoration: none;" href="" data-aos="fade-right" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="200">
+      <div class="tournament-card">
+        <div class="card-image">
+          <img src="Assets/Images/pubg-logo.jpg" alt="PUBG">
+          <span class="status upcoming">UPCOMING</span>
+        </div>
+
+        <div class="card-content">
+          <h3>PUBG Battle Royale</h3>
+          <p class="prize">Prize Pool: <span>$2,500</span></p>
+          <p class="entry">Entry Fee: $10</p>
+
+          <div class="progress-bar">
+            <div class="progress" style="width: 40%;"></div>
+          </div>
+
+          <button class="join-btn">Register</button>
+        </div>
+      </div>
+</a>
+      <!-- Card 3 -->
+       <a style="text-decoration: none;" href="" data-aos="fade-right" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="400">
+      <div class="tournament-card">
+        <div class="card-image">
+          <img src="Assets/Images/fifa-logo.jpg" alt="FIFA">
+          <span class="status ended">ENDED</span>
+        </div>
+
+        <div class="card-content">
+          <h3>FIFA Ultimate Cup</h3>
+          <p class="prize">Prize Pool: <span>$1,000</span></p>
+          <p class="entry">Entry Fee: $5</p>
+
+          <div class="progress-bar">
+            <div class="progress" style="width: 100%;"></div>
+          </div>
+
+          <button class="join-btn disabled">Completed</button>
+        </div>
+      </div>
+</a>
+
+
+
+    </div>
+<a style="text-decoration: none;" href="tournaments.html"><button class="moreforall mt-5">More</button></a>
+
+    <!-- container -->
+  </div>
+
+
+  <!-- section8 -->
+</div>
+
+
+
+
+<div class="container-fluid section9 currency-shop py-5 mt-5">
+  <div class="container-fluid">
+    <h2 class="res-hdg text-center currency-heading mb-5 pb-4" data-aos="fade-down" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="00">Digital Vault Deals</h2>
+
+    <div class="row g-4 justify-content-center">
+
+      <!-- Card 1: PUBG UC -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-right" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="0">
+        <div class="currency-card">
+          <img src="Assets/Images/uc.png" alt="PUBG UC" class="currency-img2">
+          <h4>PUBG UC</h4>
+          <button class="buy-btn hvr-bounce-to-top">Buy Now</button>
+        </div>
+      </div>
+
+      <!-- Card 2: Free Fire Diamonds -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-right" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="200">
+        <div class="currency-card">
+          <img src="Assets/Images/ff-dim.png" alt="Free Fire Diamonds" class="currency-img">
+          <h4>Free Fire Diamonds</h4>
+          <button class="buy-btn hvr-bounce-to-top">Buy Now</button>
+        </div>
+      </div>
+
+      <!-- Card 3: Roblox Robux -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-right" data-aos-duration="1000" data-aos-anchor-placement="bottom-bottom" data-aos-delay="400">
+        <div class="currency-card">
+          <img src="Assets/Images/robloxrobucks.png" alt="Robux" class="currency-img">
+          <h4>Roblox Robux</h4>
+          <button class="buy-btn hvr-bounce-to-top">Buy Now</button>
+        </div>
+      </div>
+<a style="text-decoration: none;" href="store.html"><button class="moreforall mt-5 mb-5">More</button></a>
+
+    </div>
+
+
+  
+    
+</div>
+
+  <!-- section 9 -->
+</div>
+
+<div class="section-divider"></div>
+
+<div class="container-fluid bg-dark text-white pt-5 pb-4">
+  <div class="container-fluid footin" style="margin-bottom: 100px !important;">
+    <div class="row">
+
+      <!-- Contact -->
+      <div class="col-lg-4 col-md-6 mb-4 col-8" id="leftsidefooter">
+        <h3 class="fw-bold pb-4" style="font-family: gamestyle;">Contact Us</h3>
+        <p style="font-weight: 600;"><i class="bi bi-telephone-fill"></i> +92 3194725035</p>
+        <p style="font-weight: 600;"><i class="bi bi-geo-alt-fill"></i> Korangi 5 1/2 D-496</p>
+        <p style="font-weight: 600;"><i class="bi bi-envelope-fill"></i> topmuneeb@gmail.com</p>
+        <p style="font-weight: 600;font-family: gamestyle;"><i class="bi bi-globe2"></i> mortalz</p>
+      </div>
+
+      <!-- Links -->
+      <div class="col-lg-4 mb-4" id="ql">
+        <h3 class="fw-bold pb-4" style="font-family: gamestyle;">Quick Links</h3>
+        <ul class="list-unstyled" style="font-size: 16px; font-weight: 600;font-family: gamestyle;">
+          <li class=""><a href="games.html" class="text-white text-decoration-none">Games</a></li>
+          <li class="pt-2"><a href="store.html" class="text-white text-decoration-none">Store</a></li>
+          <li class="pt-2"><a href="tournaments.html" class="text-white text-decoration-none">Tournaments</a></li>
+          <li class="pt-2"><a href="about.html" class="text-white text-decoration-none">About</a></li>
+        
+
+        </ul>
+      </div>
+
+      <!-- Latest -->
+      <div class="col-lg-4 col-md-6 mb-4 col-4">
+        <h3 class="fw-bold pb-4" style="font-family: gamestyle;">Follow Us</h3>
+        <div class="d-flex gap-2 mt-2 social-icons2">
+          <a href="#"><i class="bi bi-facebook fs-4 text-white"></i></a>
+          <a href="#"><i class="bi bi-whatsapp fs-4 text-white"></i></a>
+          <a href="#"><i class="bi bi-youtube fs-4 text-white"></i></a>
+          <a href="#"><i class="bi bi-instagram fs-4 text-white"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="border-light" />
+  
+    <div class="text-center cpdiv mt-3" style="font-family: gamestyle; margin-bottom: 30px !important;">
+      <p class="mb-2"><span class="text-white" style="font-family: gamestyle;">Copyright</span> © <span class="text-white" style="font-family: gamestyle;">Mortalz .</span> <span class="text-white ps-3" style="font-family: gamestyle;word-spacing: 4px;"> All Rights are Reserved</span></p>
+      <p class="mb-0" style="display: inline-block; display: inline;"><span class="text-white pe-1" style="font-family: gamestyle; word-spacing: 8px;">This site is Developed by</span> </p>
+
+<span data-aos="fade-up" data-aos-delay="1000" data-aos-duration="1000" data-aos-offset="70">M</span><span data-aos="fade-up" data-aos-delay="1100" data-aos-duration="1000" data-aos-offset="70">u</span><span data-aos="fade-up" data-aos-delay="1200" data-aos-duration="1000" data-aos-offset="70">n</span><span data-aos="fade-up" data-aos-delay="1300" data-aos-duration="1000" data-aos-offset="70">e</span><span data-aos="fade-up" data-aos-delay="1400" data-aos-duration="1000" data-aos-offset="70">e</span><span data-aos="fade-up" data-aos-delay="1500" data-aos-duration="1000" data-aos-offset="70">b</span>
+<span data-aos="fade-up" data-aos-delay="1600" data-aos-duration="1000" data-aos-offset="70">&nbsp;</span><span data-aos="fade-up" data-aos-delay="1700" data-aos-duration="1000" data-aos-offset="70">U</span><span data-aos="fade-up" data-aos-delay="1800" data-aos-duration="1000" data-aos-offset="70">r</span><span data-aos="fade-up" data-aos-delay="900" data-aos-offset="70">&nbsp;</span><span data-aos="fade-up" data-aos-delay="1900" data-aos-duration="1000" data-aos-offset="70">R</span><span data-aos="fade-up" data-aos-delay="2000" data-aos-duration="1000" data-aos-offset="70">e</span><span data-aos="fade-up" data-aos-delay="2100" data-aos-duration="1000" data-aos-offset="70">h</span><span data-aos="fade-up" data-aos-delay="2200" data-aos-duration="1000" data-aos-offset="70">m</span><span data-aos="fade-up" data-aos-delay="2300" data-aos-duration="1000" data-aos-offset="70">a</span><span data-aos="fade-up" data-aos-delay="2400" data-aos-duration="1000" data-aos-offset="70">n</span>
+
+
+    </div>
+  </div>
+
+
+
+
+
+<script>
+  AOS.init();
+</script>
+
+</body>
+
+</html>
+
+
